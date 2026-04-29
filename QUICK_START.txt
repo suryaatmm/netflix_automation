@@ -1,0 +1,63 @@
+🚀 QUICK START - Desktop App Development
+
+═══════════════════════════════════════════════════════════════════════════
+
+⚡ FASTEST WAY TO DEVELOP:
+  
+  make dev-watch
+  
+  This runs your app directly from source code and auto-restarts when you 
+  make changes. Perfect for active development!
+
+═══════════════════════════════════════════════════════════════════════════
+
+📦 BUILD FOR TESTING/DISTRIBUTION:
+
+  make build          # Create the packaged app
+  make build-run      # Build and test immediately
+
+═══════════════════════════════════════════════════════════════════════════
+
+✨ ALL COMMANDS:
+
+  make dev            Run the app once
+  make dev-watch      Run with auto-restart on code changes  ⭐ RECOMMENDED
+  make build          Build the final packaged app
+  make build-run      Build and run the packaged version
+  make clean          Remove build artifacts
+  make help           Show full documentation
+
+═══════════════════════════════════════════════════════════════════════════
+
+📖 DETAILED GUIDE:
+
+  See DESKTOP_DEV_GUIDE.md for complete documentation
+
+═══════════════════════════════════════════════════════════════════════════
+
+💡 TYPICAL WORKFLOW:
+
+  1. Start development:
+     make dev-watch
+  
+  2. Edit your code (files auto-update):
+     - UI changes: src/ads_automation/desktop/launcher.py
+     - New flows: src/ads_automation/flows/
+     - Core logic: src/ads_automation/core/
+  
+  3. See changes instantly in the running app! 
+  
+  4. When ready to test the packaged version:
+     make build-run
+
+═══════════════════════════════════════════════════════════════════════════
+
+❓ QUESTIONS?
+
+  See DESKTOP_DEV_GUIDE.md for:
+  - Detailed workflow examples
+  - Troubleshooting
+  - Directory structure
+  - Key files explanation
+
+═══════════════════════════════════════════════════════════════════════════

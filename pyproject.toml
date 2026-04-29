@@ -1,0 +1,21 @@
+[project]
+name = "ads-automation"
+version = "0.1.0"
+description = "Scalable skeleton for orchestrated ad publishing automation."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.54.0",
+    "pyinstaller>=6.18.0",
+    "python-dotenv>=1.1.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
